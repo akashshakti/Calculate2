@@ -1,0 +1,88 @@
+body {
+    background: #1e1e2f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.calculator {
+    background: #2c2c44;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    width: 90%;
+    max-width: 350px;
+}
+
+.display {
+    width: 100%;
+    height: 60px;
+    background: #111;
+    color: #fff;
+    text-align: right;
+    font-size: 2em;
+    padding: 1%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    overflow-x: auto;
+    margin-right: 3px;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button {
+    padding: 15px;
+    font-size: 1.1em;
+    background: #3a3a5a;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #505080;
+}
+
+.equal {
+    grid-column: span 2;
+    background: royalblue;
+}
+
+.equal:hover {
+    background: rgb(17, 31, 73);
+}
+
+.clear {
+    background: red;
+}
+
+.clear:hover {
+    background: #c2185b;
+}
+.deleteLast{
+    background-color: royalblue;
+}
+
+.deleteLast:hover {
+    background: rgb(17, 31, 73);
+}
+
+/* Mobile Friendly */
+@media (max-width: 500px) {
+    .display {
+        font-size: 1.5em;
+    }
+    button {
+        padding: 12px;
+        font-size: 1em;
+    }
+}
